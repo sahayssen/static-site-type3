@@ -9,21 +9,21 @@
   import RelatedLinks from '$lib/components/RelatedLinks.svelte';
 
   // Article metadata
-  let headline = 'Become a force for good. Join our next class.';
+  let headline = 'Breaking news: this is my third attempt at the homework.';
   let byline = 'NYCity News Service';
   let pubDate = '2026-01-31';
 
   // Related stories
   const relatedStories = [
-    { headline: 'How America\'s top news organizations escape rigid publishing systems to design beautiful data-driven stories on deadline.', href: 'https://palewi.re/docs/coding-the-news/' },
-    { headline: 'How to install, configure and use Visual Studio Code, GitHub and Copilot', href: 'https://palewi.re/docs/coding-the-news/scripts/week-1/' },
-    { headline: "How to publish a website with Node.JS and GitHub Actions", href:"https://palewi.re/docs/coding-the-news/scripts/week-2/"},
+    { headline: 'Sign of the Times? The Grinch Just Reversed His BBL.', href: 'https://reductress.com/post/sign-of-the-times-the-grinch-just-reversed-his-bbl/' },
+    { headline: 'AI Chatbot That Only Responds ‘Huh’ Valued At $200 Billion', href: 'https://theonion.com/ai-chatbot-that-only-responds-huh-valued-at-200-billion/' },
+    { headline: "Tinder Hasn’t Worked, So I’m Putting Myself on Zillow", href:"https://www.mcsweeneys.net/articles/tinder-hasnt-worked-so-im-putting-myself-on-zillow"},
   ];
 </script>
 
 <!-- This sets the page title in the browser tab -->
 <svelte:head>
-  <title>{headline} | NYCity News Service</title>
+  <title>{headline} | Sophie's Static Site </title>
   <meta name="description" content="At the Craig Newmark Graduate School of Journalism at the City University of New York, change is in our DNA. That comes of being born in 2006, as the digital revolution was transforming our profession in ways none of us could have imagined." />
 </svelte:head>
 
